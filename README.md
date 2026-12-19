@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://zestyrookie.github.io/My-Portfolio/"><b>Live site</b></a> ·
+  <a href="https://zestyrookie.github.io/SD-Assignment/"><b>Live site</b></a> ·
   <a href="https://www.linkedin.com/in/rohitahi">LinkedIn</a> ·
   <a href="https://github.com/Zestyrookie">GitHub</a>
 </p>
@@ -72,8 +72,8 @@ This is my personal portfolio: a place to showcase the projects I've built, the 
 No installation is required. Clone the repository and open the file:
 
 ```bash
-git clone https://github.com/Zestyrookie/My-Portfolio.git
-cd My-Portfolio
+git clone https://github.com/Zestyrookie/SD-Assignment.git
+cd SD-Assignment
 open index.html
 ```
 
@@ -88,7 +88,7 @@ Then visit <http://localhost:8000>.
 ## Project structure
 
 ```
-My-Portfolio/
+SD-Assignment/
 ├── index.html      # The entire site: markup, styles and scripts
 ├── docs/           # Screenshots used in this README
 └── README.md
@@ -106,7 +106,7 @@ All content lives in `index.html`:
 
 - LinkedIn: [linkedin.com/in/rohitahi](https://www.linkedin.com/in/rohitahi)
 - GitHub: [@Zestyrookie](https://github.com/Zestyrookie)
-- Email: use the **Copy email** button on the [live site](https://zestyrookie.github.io/My-Portfolio/)
+- Email: use the **Copy email** button on the [live site](https://zestyrookie.github.io/SD-Assignment/)
 
 ---
 
