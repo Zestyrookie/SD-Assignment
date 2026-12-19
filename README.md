@@ -1,12 +1,14 @@
-# 👋 Hi, I'm Rohit
+<h1 align="center">Rohit Ahi · Portfolio</h1>
 
 <p align="center">
-  <img src="docs/home.png" alt="Portfolio home page" width="85%">
+  <i>Software with purpose.</i><br>
+  A fast, accessible, single-page portfolio built with plain HTML, CSS and JavaScript.
 </p>
 
 <p align="center">
-  <b>Software with purpose.</b><br>
-  My personal portfolio: projects, experience and the things I'm building.
+  <a href="https://zestyrookie.github.io/My-Portfolio/"><b>Live site</b></a> ·
+  <a href="https://www.linkedin.com/in/rohitahi">LinkedIn</a> ·
+  <a href="https://github.com/Zestyrookie">GitHub</a>
 </p>
 
 <p align="center">
@@ -14,56 +16,60 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/dependencies-none-brightgreen" alt="No dependencies">
+  <img src="https://img.shields.io/badge/hosted%20on-GitHub%20Pages-181717?logo=github&logoColor=white" alt="GitHub Pages">
 </p>
 
 <p align="center">
-  🌐 <a href="https://zestyrookie.github.io/My-Portfolio/"><b>View the live site</b></a>
+  <img src="docs/home.png" alt="Portfolio home page" width="90%">
 </p>
 
 ---
 
-## ✨ Highlights
+## Overview
 
-- 🌗 **Dark and light mode.** It follows your system theme and remembers your choice.
-- 🧭 **Smooth single-page navigation.** Animated transitions between Home, Projects, Work and Blog.
-- 📱 **Fully responsive.** Works on phones, tablets and desktops.
-- ♿ **Accessible.** ARIA labels and support for reduced-motion settings.
-- ⚡ **Zero dependencies.** One `index.html` file, with no frameworks and no build step.
-- 📋 **Copy email button.** One click, no spam-bot-friendly address in the page text.
+This is my personal portfolio: a place to showcase the projects I've built, the cloud and AI programs I've completed, and how I like to work. The whole site is a single `index.html` file with no frameworks, no build step and no external requests, so it loads instantly and runs anywhere.
 
----
+## Features
 
-## 🖼️ What's on the site
+| | |
+|---|---|
+| **Light and dark themes** | Follows the system preference on first visit and remembers your choice afterwards. |
+| **Single-page navigation** | Hash-based routing with animated transitions between Home, Projects, Work and Blog. |
+| **Project detail pages** | Each project card opens its own page, generated from the card's content. |
+| **Responsive layout** | Designed to work from small phones to large desktop screens. |
+| **Accessibility** | Semantic markup, ARIA labels, and support for the `prefers-reduced-motion` setting. |
+| **Copy email button** | One click copies my email address, with a fallback for browsers without clipboard support. |
+| **Zero dependencies** | Plain HTML, CSS and vanilla JavaScript. Nothing to install. |
+
+## Preview
 
 | Home | Sections |
 |:---:|:---:|
-| ![Home](docs/home.png) | ![Sections](docs/home-sections.png) |
+| <img src="docs/home.png" alt="Home" width="100%"> | <img src="docs/home-sections.png" alt="Home sections" width="100%"> |
 
 | Projects | Project details |
 |:---:|:---:|
-| ![Projects](docs/projects.png) | ![Project details](docs/project-details.png) |
+| <img src="docs/projects.png" alt="Projects" width="100%"> | <img src="docs/project-details.png" alt="Project details" width="100%"> |
 
-### Projects featured
+## Featured work
 
-| Project | Status |
-|---|---|
-| 🏥 Healthcare IoT Management System | Ongoing |
-| 🛡️ [PromptArmour: LLM Privacy Proxy](https://github.com/Zestyrookie/Prompt-Armour) | Completed |
-| 🤖 Telegram Bot: University Event Booking System | Completed |
+| Project | Description | Status |
+|---|---|---|
+| **Healthcare IoT Management System** | A hospital management system for monitoring and managing healthcare data. | Ongoing |
+| **[PromptArmour](https://github.com/Zestyrookie/Prompt-Armour)** | An LLM privacy proxy that detects and masks sensitive data before it reaches a language model. | Completed |
+| **Telegram Bot: University Event Booking** | A Telegram bot for browsing and booking university events. | Completed |
 
-### Experience and learning
+## Experience and learning
 
-- **AICTE AWS AI-ML Virtual Internship** (May to Jul 2023)
-- **AICTE AWS Cloud Virtual Internship** (Sep to Nov 2023)
-- **AICTE Google Cloud GenAI and Google Android Development** (Aug 2024)
+- **AICTE AWS AI-ML Virtual Internship**, May to Jul 2023
+- **AICTE AWS Cloud Virtual Internship**, Sep to Nov 2023
+- **AICTE Google Cloud GenAI and Google Android Development**, Aug 2024
 
-**Skills:** Python · SQL · Java
+**Core skills:** Python · SQL · Java
 
----
+## Run locally
 
-## 🚀 Run it locally
-
-No installs needed.
+No installation is required. Clone the repository and open the file:
 
 ```bash
 git clone https://github.com/Zestyrookie/My-Portfolio.git
@@ -71,40 +77,39 @@ cd My-Portfolio
 open index.html
 ```
 
-Or serve it on a local server:
+Or serve it with a local web server:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000>.
+Then visit <http://localhost:8000>.
 
----
+## Project structure
 
-## 🎨 Make it your own
+```
+My-Portfolio/
+├── index.html      # The entire site: markup, styles and scripts
+├── docs/           # Screenshots used in this README
+└── README.md
+```
 
-Everything lives in `index.html`:
+## Customising
 
-- **Text and projects:** edit the HTML cards in each section.
-- **Colors and theme:** change the CSS variables at the top of the `<style>` block.
-- **Repository links:** update the `repositoryUrls` map inside the `<script>` block.
+All content lives in `index.html`:
 
----
+- **Content:** edit the HTML cards in each section.
+- **Colours and themes:** change the CSS variables at the top of the `<style>` block.
+- **Repository links:** update the `repositoryUrls` map in the `<script>` block.
 
-## 🧰 Tech
+## Contact
 
-Plain **HTML**, **CSS** and **vanilla JavaScript**. It uses a hash-based router, `localStorage` for the theme and the Clipboard API, and makes no external requests.
-
----
-
-## 🤝 Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/rohitahi)
-- 🐙 [GitHub](https://github.com/Zestyrookie)
-- ✉️ Use the **Copy email** button on the site
+- LinkedIn: [linkedin.com/in/rohitahi](https://www.linkedin.com/in/rohitahi)
+- GitHub: [@Zestyrookie](https://github.com/Zestyrookie)
+- Email: use the **Copy email** button on the [live site](https://zestyrookie.github.io/My-Portfolio/)
 
 ---
 
 <p align="center">
-  <b>BUILD · LEARN · IMPROVE</b>
+  <sub>BUILD · LEARN · IMPROVE</sub>
 </p>
